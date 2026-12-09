@@ -1,6 +1,7 @@
 <script setup>
 import Bio from './components/Bio.vue'
 import NewsList from './components/NewsList.vue'
+import ExperienceList from './components/ExperienceList.vue'
 import EducationList from './components/EducationList.vue'
 import PublicationList from './components/PublicationList.vue'
 import AwardList from './components/AwardList.vue'
@@ -17,6 +18,8 @@ import Footer from './components/Footer.vue'
 
   <main>
     <NewsList />
+    <hr>
+    <ExperienceList />
     <hr>
     <EducationList />
     <hr>

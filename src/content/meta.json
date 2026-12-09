@@ -1,8 +1,9 @@
 {
     "name": "Zihao Yu (虞子豪)",
-    "description": "<b>Biography:</b> I'm a Ph.D. student at Tsinghua University, and now a member of [The System and Ubiquitous Networking Group (SUN)](http://tns.thss.tsinghua.edu.cn/sun/) led by [Prof. Yuan He](http://www.greenorbs.org/people/heyuan). <br><b>Interests:</b> Wireless Network, &nbsp; Internet of Things, &nbsp; MAC Protocol Design.<br><b>Contact Me:</b> <a style = \"color: black\">zh-yu17[at]mails.tsinghua.edu.cn; &nbsp; zihaoyu98[at]gmail.com</a>",
+    "description": "<b>Biography:</b> I am an ML Systems Engineer at <b>ByteDance</b> (Hangzhou, China), working on large-scale machine learning training frameworks. Previously, I was a Principal Engineer at <b>Huawei</b> (2023–2026), where I led cross-AZ/DC LLM distributed training R&D and contributed to LLM inference KV-Cache scheduling and post-training/RL infrastructure. I received my Ph.D. in Computer Science from <b>Tsinghua University</b> in 2023, advised by [Prof. Yuan He](http://www.greenorbs.org/people/heyuan) in [The System and Ubiquitous Networking Group (SUN)](http://tns.thss.tsinghua.edu.cn/sun/), and my B.Eng. from the School of the Gifted Young (SGY) at <b>USTC</b> in 2017.<br><b>Interests:</b> AI Infrastructure, &nbsp; Distributed LLM Training & Inference, &nbsp; Reinforcement Learning Systems, &nbsp; Networking & Wireless Systems.<br><b>Contact Me:</b> <a style=\"color: black\">zihaoyu98[at]gmail.com</a>",
     "contact": {
         "Github": {"icon": "fa fa-github", "url": "https://github.com/ZihaoYu17"},
+        "LinkedIn": {"icon": "fa fa-linkedin-square", "url": "https://www.linkedin.com/in/zihao-yu-a14470147/"},
         "ORCID": {"icon": "ai ai-orcid", "url": "https://orcid.org/0000-0002-0372-5926"}
     }
 }

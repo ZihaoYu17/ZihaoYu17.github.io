@@ -1,8 +1,11 @@
 [
     {
         "category": "Honors", "list": [
+            {"date": "2025", "content": "Major Contribution Special Award, Huawei | 华为重大贡献专项奖"},
+            {"date": "2024", "content": "2012 Laboratories President's Award, Huawei | 华为2012实验室总裁奖"},
+            {"date": "2024 H1", "content": "Innovation Pioneer (24H1), Huawei | 华为24H1创新先锋"},
             {"date": "2021.10", "content": "Tsinghua University Wuqing Talent Scholarship | 清华大学武清英才奖学金"},
-            {"date": "2015.9", "content": "Bronze Award of the Class for the Gifted Young of USTC | 中国科学技术大学少年班学院铜奖"}
+            {"date": "2015.09", "content": "Bronze Award of the Class for the Gifted Young of USTC | 中国科学技术大学少年班学院铜奖"}
         ]
     }
 ]

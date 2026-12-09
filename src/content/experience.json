@@ -1,0 +1,22 @@
+[
+    {
+        "company": "ByteDance",
+        "role": "ML Systems Engineer (Training Framework)",
+        "location": "Hangzhou, China",
+        "date": "2026.11 - Present",
+        "summary": "Working on large-scale machine learning training frameworks and AI infrastructure.",
+        "highlights": []
+    },
+    {
+        "company": "Huawei",
+        "role": "Principal Engineer",
+        "location": "Beijing, China",
+        "date": "2023.08 - 2026.11",
+        "summary": "Led core technical R&D on cross-AZ/DC LLM distributed training (RegionalAI) and contributed to LLM inference and post-training/RL infrastructure. Invited speaker at the CCF Distributed Computing Conference and ODCC Summit.",
+        "highlights": [
+            "**Cross-AZ/DC LLM Distributed Training:** Led cross-AZ/DC collaborative training at 10,000+-accelerator scale with <3% end-to-end overhead in production network trials; delivered 5 technology transfers and 7 patent applications (integrated into Ascend Cloud, MindSpeed, CANN, and xLink).",
+            "**Parallelism, Collectives & Overlap:** Built DP/PP cross-domain overhead modeling and automated parallelism search (70B–12T models, 1,000+ km) with heterogeneous Ascend 910B/910C load balancing; proposed hierarchical pipelined collective communication for asymmetric multi-tier networks (ZeRO-compatible) and compute-network overlap (DP bucketing / PP multi-stream).",
+            "**LLM Inference & Post-Training / RL:** Contributed to unified KV-Cache scheduling control plane design for LLM inference, Pangu LLM post-training development, and Huawei Cloud ModelArts agentic RL framework optimization."
+        ]
+    }
+]

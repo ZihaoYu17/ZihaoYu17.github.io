@@ -1,5 +1,8 @@
 [
-    {"date": "[2022.08]", "content": "Our work <i>RF-Transformer</i> on unified backscatter communication was accepted by <b>ACM MobiCom 2022!"},
+    {"date": "[2026.11]", "content": "Joined <b>ByteDance</b> (Hangzhou) as an ML Systems Engineer working on large-scale ML training frameworks!"},
+    {"date": "[2023.08]", "content": "Joined <b>Huawei</b> (Beijing) as a Principal Engineer working on AI Infrastructure and Distributed LLM Training!"},
+    {"date": "[2023.06]", "content": "Successfully defended my Ph.D. thesis and graduated from <b>Tsinghua University</b>!"},
+    {"date": "[2022.08]", "content": "Our work <i>RF-Transformer</i> on unified backscatter communication was accepted by <b>ACM MobiCom 2022</b>!"},
     {"date": "[2022.03]", "content": "Our survey paper on Cross-Technology Communication was accepted by <b>ACM Computing Surveys</b>!"},
     {"date": "[2022.01]", "content": "Our work <i>SmarTiSCH</i> on TSCH scheduler design was accepted by <b>ACM/IEEE IPSN 2022</b>!"}
 ]
